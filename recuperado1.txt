@@ -1,0 +1,4 @@
+Cifrado Hill con matriz 2x2.
+Este es un parrafo de prueba para verificar
+que los saltos de linea se mantienen intactos
+despues de cifrar y descifrar el archivo. 

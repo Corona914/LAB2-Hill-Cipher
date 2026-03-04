@@ -1,0 +1,7 @@
+def saludo():
+    print("Hola, este es un mensaje de prueba.")
+    for i in range(5):
+        print(f"Iteracion: {i}")
+
+# Ejecutando la funcion
+saludo()
